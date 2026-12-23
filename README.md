@@ -1,13 +1,18 @@
 # Python Marvellous
  
-My Python practice programs and assignment solutions from the **Python – Machine Learning with Automations, AI & Generative AI** batch at [Marvellous Infosystems](https://www.marvellousinfosystems.com), Pune, taught by Piyush Manohar Khairnar.
+My Python  programs and assignment solutions from the **Python – Machine Learning with Automations, AI & Generative AI** batch at [Marvellous Infosystems](https://www.marvellousinfosystems.com), Pune, taught by Piyush Manohar Khairnar.
 
 --------
 # PYTHON_APPLICATION
 
+| SR. No | Program No | Description | Language | Learnings | Link |
+|--------|------------|-------------|----------|-----------|------|
+
 
 # ASSIGNMENT_SOLUTIONS
 
+| SR. No | Program No | Description | Language | Learnings | Link |
+|--------|------------|-------------|----------|-----------|------|
 
 
 
