@@ -5,9 +5,9 @@ My Python  programs and assignment solutions from the **Python – Machine Learn
 --------
 # PYTHON_APPLICATION
 
-| SR. No | Program No | Description | Language | Learnings | Link |
-|--------|------------|-------------|----------|-----------|------|
-
+| SR. No | Program No | Description | Language | Learnings | Link | Explanation |
+|--------|------------|-------------|----------|-----------|------|-------------|
+| 1 | Ganesh.py | First Code | Python | print function | [Code](./PYTHON_APPLICATION/Ganesh.py)| |
 
 # ASSIGNMENT_SOLUTIONS
 
