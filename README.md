@@ -7,7 +7,7 @@ My Python  programs and assignment solutions from the **Python – Machine Learn
 
 | SR. No | Program No | Description | Language | Learnings | Link | Explanation |
 |--------|------------|-------------|----------|-----------|------|-------------|
-| 01 | Ganesh.py | First Code | Python | print function | [Code](./PYTHON_APPLICATION/Ganesh.py)| [Link](./Explaination/Ganesh.png)|
+| 01 | Ganesh.py | First Code | Python | print function | [Code](./PYTHON_APPLICATION/Ganesh.py)| [Link](Explaination/Python_applications_programs/Ganesh.png) |
 
 # ASSIGNMENT_SOLUTIONS
 
@@ -15,7 +15,7 @@ My Python  programs and assignment solutions from the **Python – Machine Learn
 
 | SR. No | Program No | Description | Language | Learnings | Link | Explanation |
 |--------|------------|-------------|----------|-----------|------|-------------|
-| 01 | Q1.py | Write a program which contains one function named as Display() that prints "Jay Ganesh" on console. | Python | user define function and Dunder methods | [Code](ASSIGNMENT_SOLUTIONS/ASSIGNMENT_09/Q1.py) |  |
+| 01 | Q1.py | Write a program which contains one function named as Display() that prints "Jay Ganesh" on console. | Python | user define function and Dunder methods | [Code](ASSIGNMENT_SOLUTIONS/ASSIGNMENT_09/Q1.py) | [Link](Explaination/ASSIGNMENTS/Q1%20Explaination.png) |
 | 02 | Q2.py | Write a program which contains one function ChkGreater() that accepts two numbers and prints the greater number. | Python | function parameters and if else | [Code](ASSIGNMENT_SOLUTIONS/ASSIGNMENT_09/Q2.py) | |
 | 03 | Q3.py | Write a program which accepts one number and prints square of that number. | Python | user input and arithmetic operators | [Code](ASSIGNMENT_SOLUTIONS/ASSIGNMENT_09/Q3.py) | |
 | 04 | Q4.py | Write a program which accepts one number and prints cube of that number. | Python | exponent operator | [Code](ASSIGNMENT_SOLUTIONS/ASSIGNMENT_09/Q4.py) | |
