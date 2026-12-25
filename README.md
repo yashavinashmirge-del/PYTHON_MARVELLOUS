@@ -7,13 +7,15 @@ My Python  programs and assignment solutions from the **Python – Machine Learn
 
 | SR. No | Program No | Description | Language | Learnings | Link | Explanation |
 |--------|------------|-------------|----------|-----------|------|-------------|
-| 1 | Ganesh.py | First Code | Python | print function | [Code](./PYTHON_APPLICATION/Ganesh.py)| [Link](./Explaination/Ganesh.png)|
+| 01 | Ganesh.py | First Code | Python | print function | [Code](./PYTHON_APPLICATION/Ganesh.py)| [Link](./Explaination/Ganesh.png)|
 
 # ASSIGNMENT_SOLUTIONS
 
-| SR. No | Program No | Description | Language | Learnings | Link |
-|--------|------------|-------------|----------|-----------|------|
+## ASSIGNMENT_NO_09
 
+| SR. No | Program No | Description | Language | Learnings | Link | Explanation |
+|--------|------------|-------------|----------|-----------|------|-------------|
+| 01 | Q1.py | Write a program which contains one function named as Display() that prints "Jay Ganesh" on console. | Python | user define function and Dunder methods | [Code](ASSIGNMENT_SOLUTIONS/ASSIGNMENT_09/Q1.py) |  |
 
 
 ## How to Run
