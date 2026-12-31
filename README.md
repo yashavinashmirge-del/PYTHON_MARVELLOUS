@@ -2,20 +2,17 @@
  
 My Python  programs and assignment solutions from the **Python – Machine Learning with Automations, AI & Generative AI** batch at [Marvellous Infosystems](https://www.marvellousinfosystems.com), Pune, taught by Piyush Manohar Khairnar.
 
-<<<<<<< HEAD
 
-=======
->>>>>>> 82ead029deabc0a395819ab7954a2edd213d0270
 
 
 ## Repository Structure
  
 ```text
 PYTHON_MARVELLOUS/
-├── PYTHON_APPLICATION_PROGRAMS/   # Class programs
-├── AUTOMATIONS/                   # Automation scripts
-├── ASSIGNMENT_SOLUTIONS/          # Assignment answers
-├── Explaination/                  # Explanation images
+├── PYTHON_APPLICATION_PROGRAMS/README.md    # Class programs
+├── AUTOMATIONS/README.md                    # Automation scripts
+├── ASSIGNMENT_SOLUTIONS/README.md           # Assignment answers
+├── Explaination/ README.md                  # Explanation images
 └── README.md
 ```
 
