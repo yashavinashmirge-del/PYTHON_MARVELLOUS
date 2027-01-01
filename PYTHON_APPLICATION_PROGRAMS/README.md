@@ -11,10 +11,10 @@
 | 07 | AdditionX.py | Add two decimal numbers | Python | float values | [Code](AdditionX.py) |
 | 08 | InputOutput.py | Accept two values and add them without conversion | Python | input() returns a string, so + joins them | [Code](InputOutput.py) |
 | 09 | InputOutputX.py | Accept two numbers and add them | Python | type conversion with int() | [Code](InputOutputX.py) |
-| 10 | Function1.py | Add two fixed numbers | Python | variable initialisation | [Code](Function1.py) |
-| 11 | Function2.py | Add two user numbers using initialised variables | Python | variables and user input | [Code](Function2.py) |
+| 10 | Function1.py | Add two fixed numbers | Python | hardcode variable initialisation and Address Space | [Code](Function1.py) |
+| 11 | Function2.py | Add two user numbers using initialised variables and user input | Python | variables and user input | [Code](Function2.py) |
 | 12 | Function3.py | Add two numbers entered by the user | Python | input() with int() | [Code](Function3.py) |
-| 13 | Function4.py | Accept input with the message inside input() | Python | input() prompt | [Code](Function4.py) |
+| 13 | Function4.py | Accept input with the message inside input( function) | Python | input() single line to print as well as to take input | [Code](Function4.py) |
 | 14 | Dunder.py | Print the name of the current module | Python | \_\_name\_\_ variable | [Code](Dunder.py) |
 | 15 | If_Else.py | Show quotient and remainder of a number divided by 2 | Python | / and % operators | [Code](If_Else.py) |
 | 16 | If_Else2.py | Check whether a number is even or odd | Python | if else | [Code](If_Else2.py) |
